@@ -1,0 +1,46 @@
+:root {
+    --primary-color: #DB5EFF;        
+    --text-color: #9FA0B1;
+    --white-color: #ffffff;      
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;	  	
+	-webkit-font-smoothing: antialiased;    
+    overflow-x:hidden;
+    font-family: 'Lato';
+    overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll */
+::-webkit-scrollbar {
+    width: 5px;
+} 
+::-webkit-scrollbar-track {
+    background-color:#171c39;
+    -webkit-border-radius: 10px;    
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    height: 100px;    
+    background-color: var(--primary-color);
+}
+/* Scroll */
+h1, h2, h3, h4, h5, h6{	
+	-webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+	margin:0;
+	padding:0;	
+	word-break: break-word;
+    font-family: 'Volkhov';
+}
